@@ -2,7 +2,7 @@
 A simple Torrent client.
 
 # Usage
-Once built, the executable can start and interact with the daemon. You simple tell it where the torrent files are stored, and it will recursively scan the directory, and install new torrents added.
+Once built, the executable can start and interact with the daemon. You simply tell it where the torrent files are stored, and it will recursively scan the directory, and install new torrents added.
 
 ```bash
 observer start
